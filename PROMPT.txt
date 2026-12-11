@@ -1,0 +1,5 @@
+Buat game edukasi web berjudul “MATH MYSTERY: THE PROBABILITY LAB” untuk siswa SMA/SMK kelas XII. Gunakan konsep berbeda dari game RPG: laboratorium detektif modern, gaya editorial minimalis, palet krem, hijau tua, dan lime, kartu investigasi, tipografi bersih, serta layout responsif.
+
+Materi wajib: (1) Kaidah pencacahan: aturan pengisian tempat, permutasi, kombinasi. (2) Peluang: ruang sampel, peluang kejadian, frekuensi harapan. (3) Peluang majemuk: kejadian saling lepas, saling bebas, dan peluang bersyarat. Setiap materi memiliki konsep, rumus, contoh soal, dan pembahasan yang benar.
+
+Fitur: dashboard progres, peta case files, kuis pilihan ganda dengan umpan balik, XP/peringkat, penyimpanan progres lokal, simulasi koin dan dadu, serta kalkulator peluang. Cantumkan kredit pada halaman utama dan footer: “Dibuat oleh: Dirza Alghifary”. Buat proyek/repository baru yang sepenuhnya terpisah; jangan mengubah game sebelumnya.
